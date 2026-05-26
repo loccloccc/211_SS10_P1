@@ -9,5 +9,4 @@ public class It211Session10Bai01Application {
     public static void main(String[] args) {
         SpringApplication.run(It211Session10Bai01Application.class, args);
     }
-
 }
